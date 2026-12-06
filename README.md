@@ -34,6 +34,10 @@ verification records for the work actually completed.
 Build log lives in `deliverables/build-log.md` — every change with its date,
 reason, and the requirement it traces to.
 
+## Setup update - 6 December 2026
+
+Hemayet started automated Data Cloud provisioning. The latest supplied screenshot shows instance creation complete and metadata setup running. Overall completion and organisation locale remain unverified. See the [dated setup evidence](evidence/2026-12-06/data-cloud-setup-progress/README.md). The prerequisite notes below record the earlier baseline.
+
 ## Org prerequisites
 
 Unlike the other tracks, this one needs provisioning before any build can start:
