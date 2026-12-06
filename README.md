@@ -38,14 +38,15 @@ reason, and the requirement it traces to.
 
 Hemayet started automated Data Cloud provisioning. The latest supplied screenshot shows instance creation complete and metadata setup running. Overall completion and organisation locale remain unverified. See the [dated setup evidence](evidence/2026-12-06/data-cloud-setup-progress/README.md). The prerequisite notes below record the earlier baseline.
 
+## Setup update - 7 December 2026
+
+Data Cloud Setup now reports the instance live and connected. The default data space is Active and accessible; All Data Streams lists 17 items with New available. Account_Home remains Inactive with Last Run Status None. Ingestion, refresh history and organisation locale remain unverified. See the [dated recheck evidence](evidence/2026-12-07/data-cloud-provisioning-recheck/README.md).
+
 ## Org prerequisites
 
 Unlike the other tracks, this one needs provisioning before any build can start:
 
-- [ ] **Turn Data Cloud on.** Setup → `Data Cloud Setup` → **Get Started**. The
-      entitlements ship with the org (`Data Cloud` permission set licence, Active,
-      200,000) but provisioning has not run. `SELECT Id FROM DataspaceScope`
-      failing with "sObject type not supported" is the tell.
+- [x] **Provision Data Cloud.** Verified by the 7 December Setup UI: instance live and connected; default data space Active. This closes the provisioning prerequisite, not ingestion or functional acceptance.
 - [ ] **Fix the org locale.** The org provisioned as `Country: United States`,
       `LanguageLocaleKey: en_US`. Every other org in this program is Australian.
       Set Locale to English (Australia), Currency to AUD, Time Zone to
