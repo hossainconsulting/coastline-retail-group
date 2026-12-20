@@ -47,11 +47,7 @@ Data Cloud Setup now reports the instance live and connected. The default data s
 Unlike the other tracks, this one needs provisioning before any build can start:
 
 - [x] **Provision Data Cloud.** Verified by the 7 December Setup UI: instance live and connected; default data space Active. This closes the provisioning prerequisite, not ingestion or functional acceptance.
-- [ ] **Fix the org locale.** The org provisioned as `Country: United States`,
-      `LanguageLocaleKey: en_US`. Every other org in this program is Australian.
-      Set Locale to English (Australia), Currency to AUD, Time Zone to
-      Australia/Sydney — **before** ingesting anything, because currency and date
-      formats propagate into the data model and are painful to unpick afterwards.
+- [x] **Fix the org locale.** Rechecked 20 December 2026: locale English (Australia), currency AUD, time zone Australia/Sydney. See the [20 December evidence](evidence/2026-12-20/org-locale-check/README.md).
 
 ---
 
