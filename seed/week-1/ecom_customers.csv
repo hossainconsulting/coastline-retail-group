@@ -1,0 +1,23 @@
+ecom_customer_id,first_name,last_name,email,phone,suburb,state,postcode,marketing_opt_in,updated_at
+ECOM-0001,Oliver,Bennett,oliver.bennett1@coastline-demo.example,+61491570100,Bondi Junction,NSW,2022,true,2026-12-10T14:00:00Z
+ECOM-0002,Charlotte,Carter,charlotte.carter2@coastline-demo.example,+61491570101,Parramatta,NSW,2150,true,2026-12-10T14:00:00Z
+ECOM-0003,Jack,Nguyen,jack.nguyen3@coastline-demo.example,+61491570102,Newcastle,NSW,2300,true,2026-12-10T14:00:00Z
+ECOM-0004,Amelia,Patel,amelia.patel4@coastline-demo.example,+61491570103,Wollongong,NSW,2500,true,2026-12-10T14:00:00Z
+ECOM-0005,Noah,Thompson,noah.thompson5@coastline-demo.example,+61491570104,Melbourne Central,VIC,3000,true,2026-12-10T14:00:00Z
+ECOM-0006,Isla,Walker,isla.walker6@coastline-demo.example,+61491570105,Chadstone,VIC,3148,true,2026-12-10T14:00:00Z
+ECOM-0007,William,Mitchell,william.mitchell7@coastline-demo.example,+61491570106,Geelong,VIC,3220,true,2026-12-05T10:00:00Z
+ECOM-0008,Mia,Turner,mia.turner8@coastline-demo.example,+61491570107,South Yarra,VIC,3141,true,2026-12-05T10:00:00Z
+ECOM-0009,Henry,Campbell,henry.campbell9@coastline-demo.example,+61491570108,Bondi Junction,NSW,2022,true,2026-12-05T10:00:00Z
+ECOM-0010,Grace,Parker,grace.parker10@coastline-demo.example,+61491570109,Parramatta,NSW,2150,true,2026-12-05T10:00:00Z
+ECOM-0011,Leo,Evans, leo.evans11@coastline-demo.example ,+61491570110,Newcastle,NSW,2300,true,2026-12-10T14:00:00Z
+ECOM-0012,Chl,Edwards, chloe.edwards12@coastline-demo.example ,+61491570111,Wollongong,NSW,2500,true,2026-12-10T14:00:00Z
+ECOM-0013,Tho,Collins, thomas.collins13@coastline-demo.example ,+61491570112,Melbourne Central,VIC,3000,true,2026-12-10T14:00:00Z
+ECOM-0014,Ava,Stewart, ava.stewart14@coastline-demo.example ,+61491570113,Chadstone,VIC,3148,true,2026-12-10T14:00:00Z
+ECOM-0015,Lucas,Morris,lucas.morris15@coastline-demo.example,+61491570114,Geelong,VIC,3220,true,2026-12-10T14:00:00Z
+ECOM-0016,Zoe,Rogers,zoe.rogers16@coastline-demo.example,+61491570115,South Yarra,VIC,3141,true,2026-12-10T14:00:00Z
+ECOM-0017,Alexander,Cook,alexander.cook17@coastline-demo.example,+61491570116,Bondi Junction,NSW,2022,true,2026-12-10T14:00:00Z
+ECOM-0018,Hannah,Morgan,hannah.morgan18@coastline-demo.example,+61491570117,Parramatta,NSW,2150,true,2026-12-10T14:00:00Z
+ECOM-0023,Liam,Richardson,liam.richardson23@coastline-demo.example,+61491570122,Geelong,VIC,3220,true,2026-12-10T14:00:00Z
+ECOM-0024,Sofia,Cox,sofia.cox24@coastline-demo.example,+61491570123,South Yarra,VIC,3141,true,2026-12-10T14:00:00Z
+ECOM-0025,Daniel,Howard,daniel.howard25@coastline-demo.example,+61491570124,Bondi Junction,NSW,2022,true,2026-12-10T14:00:00Z
+ECOM-0026,Lucy,Ward,lucy.ward26@coastline-demo.example,+61491570125,Parramatta,NSW,2150,true,2026-12-10T14:00:00Z
